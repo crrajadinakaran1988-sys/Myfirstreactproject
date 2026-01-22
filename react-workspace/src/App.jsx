@@ -16,7 +16,7 @@ function App() {
     <Navbar />
     <Home />
     <div className='container'>
-      <h1>Welcome to React workspace</h1>
+      <h1>Welcome to React workspace from App.jsx file in react</h1>
       </div>
       <Footer />
     </>
